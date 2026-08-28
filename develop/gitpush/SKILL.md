@@ -39,6 +39,10 @@ description: 自动用 git 提交代码并推送到远程仓库。当用户输�
 ✓ 提交成功！
 - 提交信息: xxx
 - 变更文件: x 个新增, x 个修改, x 个删除
+ /to/path/xxx 新增:x行，修改:x行，删除:x行
+ /to/path/xxx2 新增:x行，修改:x行，删除:x行
+ /to/path/xxx3 新增文件:x行
+ /to/path/xxx5 删除文件:x行
 - 耗时: x 秒
 - 远程推送: 已完成
 
